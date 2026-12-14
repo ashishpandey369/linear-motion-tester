@@ -271,7 +271,7 @@ void Display::drawHeader()
 
     useBuiltin(4);
     tft.setTextColor(TFT_WHITE, TFT_BLACK);
-    tft.drawCentreString("LINEAR COUNTER", HEADER_TITLE_X, HEADER_TEXT_Y, 4);
+    tft.drawCentreString("VIBRATION TESTER", HEADER_TITLE_X, HEADER_TEXT_Y, 4);
 
     drawHeaderStatusBadge();
 }
